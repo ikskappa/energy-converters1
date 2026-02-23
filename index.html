@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Energy Converters Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <header>
+        <h1>Interactive Dashboard for Energy Converters Classification</h1>
+    </header>
+    <main>
+        <section id="dashboard">
+            <h2>Energy Converters Overview</h2>
+            <div id="converter-list">
+                <!-- Dynamic content will be loaded here -->
+            </div>
+            <button id="load-data">Load Energy Converters</button>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Energy Converter Classification</p>
+    </footer>
+    <script>
+        $(document).ready(function() {
+            $('#load-data').click(function() {
+                // Sample data - replace with actual API call if needed
+                const converters = [
+                    { name: 'Solar Panel', type: 'Photovoltaic' },
+                    { name: 'Wind Turbine', type: 'Mechanical' },
+                    { name: 'Hydroelectric Dam', type: 'Hydraulic' }
+                ];
+
+                converters.forEach(converter => {
+                    $('#converter-list').append(`<div><h3>${converter.name}</h3><p>Type: ${converter.type}</p></div>`);
+                });
+            });
+        });
+    </script>
+</body>
+</html>
