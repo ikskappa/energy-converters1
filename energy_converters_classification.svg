@@ -1,0 +1,51 @@
+<svg width='800' height='600' xmlns='http://www.w3.org/2000/svg'>
+    <style>
+        .industry { fill: #4CAF50; }
+        .subcategory { fill: #2196F3; }
+        .requirements { fill: #FFC107; }
+        .converter { fill: #FF5722; }
+        text { font-family: Arial; font-size: 12px; }
+    </style>
+
+    <rect x='50' y='50' width='200' height='100' class='industry'/>
+    <text x='150' y='80' text-anchor='middle' fill='white'>Mobile Applications</text>
+    <text x='150' y='100' text-anchor='middle'>Automotive</text>
+    <text x='150' y='115' text-anchor='middle' class='converter'>Batteries</text>
+    <text x='150' y='130' text-anchor='middle' class='converter'>Fuel Cells</text>
+    <text x='150' y='150' text-anchor='middle' class='requirements'>Requirements: Lightweight, Efficiency</text>
+
+    <rect x='50' y='200' width='200' height='100' class='industry'/>
+    <text x='150' y='230' text-anchor='middle' fill='white'>Stationary Applications</text>
+    <text x='150' y='250' text-anchor='middle'>Power Generation</text>
+    <text x='150' y='265' text-anchor='middle' class='converter'>Generators</text>
+    <text x='150' y='280' text-anchor='middle' class='converter'>Heat Pumps</text>
+    <text x='150' y='300' text-anchor='middle' class='requirements'>Requirements: Reliability, Cost-effectiveness</text>
+
+    <rect x='300' y='50' width='200' height='100' class='industry'/>
+    <text x='400' y='80' text-anchor='middle' fill='white'>Maritime</text>
+    <text x='400' y='100' text-anchor='middle'>Ship Propulsion</text>
+    <text x='400' y='115' text-anchor='middle' class='converter'>Marine Engines</text>
+    <text x='400' y='130' text-anchor='middle' class='converter'>Wind Turbines</text>
+    <text x='400' y='150' text-anchor='middle' class='requirements'>Requirements: Durability, Env. Regulations</text>
+
+    <rect x='300' y='200' width='200' height='100' class='industry'/>
+    <text x='400' y='230' text-anchor='middle' fill='white'>Aerospace</text>
+    <text x='400' y='250' text-anchor='middle'>Aircraft Systems</text>
+    <text x='400' y='265' text-anchor='middle' class='converter'>Turbines</text>
+    <text x='400' y='280' text-anchor='middle' class='converter'>Solar Arrays</text>
+    <text x='400' y='300' text-anchor='middle' class='requirements'>Requirements: High Efficiency, Safety</text>
+
+    <rect x='550' y='50' width='200' height='100' class='industry'/>
+    <text x='650' y='80' text-anchor='middle' fill='white'>Agriculture/Mining</text>
+    <text x='650' y='100' text-anchor='middle'>Machinery</text>
+    <text x='650' y='115' text-anchor='middle' class='converter'>Diesel Engines</text>
+    <text x='650' y='130' text-anchor='middle' class='converter'>Electric Motors</text>
+    <text x='650' y='150' text-anchor='middle' class='requirements'>Requirements: Power Output, Resilience</text>
+
+    <rect x='550' y='200' width='200' height='100' class='industry'/>
+    <text x='650' y='230' text-anchor='middle' fill='white'>Renewable Energies</text>
+    <text x='650' y='250' text-anchor='middle'>Solar</text>
+    <text x='650' y='265' text-anchor='middle' class='converter'>Solar Panels</text>
+    <text x='650' y='280' text-anchor='middle' class='converter'>Wind Turbines</text>
+    <text x='650' y='300' text-anchor='middle' class='requirements'>Requirements: Sustainability, Minimal Footprint</text>
+</svg>
